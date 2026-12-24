@@ -1,0 +1,44 @@
+# Python virtual environments & bytecode
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Testing & tooling caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Environment variables & secrets
+.env
+.env.*
+*.pem
+*.key
+.streamlit/secrets.toml
+
+# Logs & temp files
+*.log
+tmp/
+*.tmp
+
+# OS & IDE files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Keep pre-computed artifacts tracked for zero-compute Streamlit Cloud boot
+!data/raw/*.csv
+!data/processed/*.parquet
+!data/processed/*.json
+!docs/assets/*.png
+!reports/weekly_drift_report.pdf

@@ -1,0 +1,7 @@
+lane_id,origin_port,destination_port,region_pair,base_ocean_transit_days,base_air_transit_days,free_demurrage_days,daily_demurrage_usd_per_feu,customs_duty_pct,base_ocean_feu_usd,base_air_usd_per_kg
+LANE-01,Shanghai (CNSHA),Los Angeles (USLAX),Asia <-> US West,18,4,5,275.0,0.075,3200.0,4.6
+LANE-02,Nhava Sheva (INNSA),Rotterdam (NLRTM),India <-> EU,24,4,6,240.0,0.065,2850.0,4.1
+LANE-03,Shenzhen (CNSZX),Savannah (USSAV),Asia <-> US East,28,5,5,260.0,0.08,3750.0,5.1
+LANE-04,Kolkata/Haldia (INCCU),Singapore (SGSIN),India <-> SEA,7,2,4,160.0,0.03,1150.0,2.1
+LANE-05,Hamburg (DEHAM),New York (USNYC),EU <-> US East,14,3,5,220.0,0.045,2450.0,3.85
+LANE-06,Busan (KRPUS),Long Beach (USLGB),Asia <-> US West,16,4,5,250.0,0.055,2950.0,4.35

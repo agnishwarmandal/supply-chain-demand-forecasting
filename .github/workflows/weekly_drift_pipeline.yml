@@ -1,0 +1,64 @@
+name: Weekly Supply Chain Drift Pipeline
+
+on:
+  schedule:
+    # Runs every Monday at 06:00 UTC
+    - cron: "0 6 * * 1"
+  workflow_dispatch:
+    inputs:
+      retrain_models:
+        description: "Re-run full backtest arena, STL, inventory & freight engines before drift audit"
+        required: false
+        type: boolean
+        default: false
+
+jobs:
+  drift-audit-and-pdf:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      MPLBACKEND: Agg
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Audit deterministic synthetic data (seed=42)
+        run: python -m src.generate_data --seed 42 --audit
+
+      - name: Optional full model & analytics refresh
+        if: ${{ github.event_name == 'workflow_dispatch' && inputs.retrain_models }}
+        run: |
+          python -m src.train_backtest
+          python -m src.seasonality_analysis
+          python -m src.inventory_simulator
+          python -m src.freight_arbitrage
+
+      - name: Run weekly statistical drift monitor
+        run: python -m src.drift_monitor
+
+      - name: Generate 3-page executive drift PDF
+        run: python -m src.generate_drift_pdf
+
+      - name: Run pytest verification suite
+        run: pytest tests/test_forecasting.py -v
+
+      - name: Upload executive PDF & charts artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: weekly-drift-report-pdf
+          path: |
+            reports/weekly_drift_report.pdf
+            docs/assets/*.png
+          retention-days: 90

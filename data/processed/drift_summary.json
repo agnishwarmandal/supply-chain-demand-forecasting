@@ -1,0 +1,25 @@
+{
+  "as_of_date": "2025-12-29",
+  "baseline_window": "2025-01-06..2025-11-03",
+  "current_window": "2025-11-10..2025-12-29",
+  "sku_psi_bins": 5,
+  "fleet_status": "RETRAIN_RECOMMENDED",
+  "total_skus": 12,
+  "retrain_count": 3,
+  "monitor_count": 8,
+  "healthy_count": 1,
+  "retrain_skus": [
+    "SKU-01",
+    "SKU-02",
+    "SKU-09"
+  ],
+  "cohort_psi_10bin_drift_skus": 2.7232,
+  "cohort_psi_10bin_stable_skus": 0.0737,
+  "thresholds": {
+    "psi_stable_max": 0.1,
+    "psi_moderate_max": 0.25,
+    "ks_alpha": 0.05,
+    "wape_sla_max": 0.18,
+    "abs_bias_sla_max": 0.08
+  }
+}

@@ -1,0 +1,13 @@
+sku_id,sku_name,category,unit_cost_usd,unit_selling_price_usd,unit_weight_kg,units_per_feu,unit_cbm,stockout_expedite_cost_usd,weekly_holding_cost_usd,ordering_cost_usd,primary_lane_id,drift_target_flag
+SKU-01,Servo Motor Controller,Industrial Electronics,185.0,340.0,1.4,1800,0.0372,12.48,3.2,850.0,LANE-01,True
+SKU-02,Industrial IoT Gateway,Industrial Electronics,220.0,410.0,0.9,2400,0.0279,15.2,3.8,920.0,LANE-02,True
+SKU-03,PLC Power Supply Module,Industrial Electronics,145.0,265.0,1.8,1600,0.0419,9.36,2.6,780.0,LANE-06,False
+SKU-04,Technical Fleece Jacket,Apparel & Textiles,28.0,74.0,0.65,4200,0.016,2.4,0.75,620.0,LANE-03,False
+SKU-05,Organic Cotton Workshirt,Apparel & Textiles,19.0,48.0,0.4,6000,0.0112,1.66,0.52,540.0,LANE-02,False
+SKU-06,Waterproof Cargo Pant,Apparel & Textiles,24.0,62.0,0.55,4800,0.014,2.15,0.65,580.0,LANE-04,False
+SKU-07,Brushed Steel Faucet Set,Home & Kitchen Hardware,64.0,138.0,2.6,1200,0.0558,4.79,1.45,700.0,LANE-01,False
+SKU-08,Soft-Close Hinge Kit,Home & Kitchen Hardware,14.0,36.0,0.8,5200,0.0129,1.22,0.38,490.0,LANE-03,False
+SKU-09,Smart Thermostatic Valve,Home & Kitchen Hardware,92.0,195.0,1.1,2200,0.0305,7.41,1.95,810.0,LANE-05,True
+SKU-10,Phase-Change Gel Pack 48h,Cold-Chain Packaging,11.0,29.0,1.2,5000,0.0134,1.26,0.34,460.0,LANE-04,False
+SKU-11,Insulated Biopharma Tote,Cold-Chain Packaging,78.0,162.0,2.4,1100,0.0609,7.0,1.75,760.0,LANE-05,False
+SKU-12,Vacuum Thermal Liner Box,Cold-Chain Packaging,46.0,104.0,1.5,1900,0.0353,4.29,1.1,640.0,LANE-06,False
