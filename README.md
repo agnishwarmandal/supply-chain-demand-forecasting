@@ -1,13 +1,13 @@
 # Supply Chain & Freight Demand Forecasting Engine
 
 [![Weekly Drift Pipeline](https://github.com/agnishwarmandal/supply-chain-demand-forecasting/actions/workflows/weekly_drift_pipeline.yml/badge.svg)](https://github.com/agnishwarmandal/supply-chain-demand-forecasting/actions/workflows/weekly_drift_pipeline.yml)
-![Streamlit Cloud](https://img.shields.io/badge/Streamlit%20Cloud-TBD%20%E2%80%94%20Deploy%20from%20main%20%28app.py%29-0F4C81)
+[![Streamlit Cloud](https://img.shields.io/badge/Streamlit%20Cloud-Live%20App-0F4C81)](https://supply-chain-demand-forecasting-8142.streamlit.app/)
 ![Python 3.12](https://img.shields.io/badge/Python-3.12-0D9488)
 ![Zero Cost Stack](https://img.shields.io/badge/Stack-%240%20Open%20Source-475569)
 
 End-to-end, 100% free-stack (`$0`) forecasting, stochastic inventory optimization, EXIM freight trade-lane arbitrage, and automated statistical drift-monitoring platform built for **Meridian Global Freight & Supply Co.** *(synthetic 12-SKU, 6-lane cross-border distribution case study, `2023-01-09` to `2025-12-29`, `seed=42`)*.
 
-> **Quick Links:** [Weekly Executive Drift Report (PDF)](reports/weekly_drift_report.pdf) · [Technical Methodology](docs/methodology.md) · [Project Specification](docs/PROJECT_SPEC.md)
+> **Quick Links:** [Live Streamlit App](https://supply-chain-demand-forecasting-8142.streamlit.app/) · [Weekly Executive Drift Report (PDF)](reports/weekly_drift_report.pdf) · [Technical Methodology](docs/methodology.md) · [Project Specification](docs/PROJECT_SPEC.md)
 
 ---
 
